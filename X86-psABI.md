@@ -4,7 +4,7 @@ The [master](https://github.com/hjl-tools/x86-psABI/tree/master) branch contains
 * The x86-64 psABI updated for passing/returning empty type can be downloaded from [here](x86-64-psABI-empty.pdf)
 * The x86-64 psABI draft without PLT can be downloaded from [here](x86-64-psABI-secure.pdf)
 * The Intel386 psABI version 1.1 can be downloaded from [here](intel386-psABI-1.1.pdf).
-* The Intel386 psABI version draft for converting load via GOT slot to load immediate can be downloaded from [here](intel386-psABI-draft.pdf).
+* The Intel386 psABI version draft for clarifying R_386_GOT32 and R_386_GOT32X relocations can be downloaded from [here](intel386-psABI-draft.pdf).
 * The Intel386 psABI updated for passing/returning empty type can be downloaded from [here](intel386-psABI-empty.pdf).
 * The IA MCU psABI version 0.7 can be downloaded from [here](iamcu-psABI-0.7.pdf).
 * The IA MCU psABI updated for passing/returning empty type can be downloaded from [here](iamcu-psABI-empty.pdf).

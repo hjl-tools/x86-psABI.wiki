@@ -4,4 +4,5 @@ The [hjl/master](https://github.com/hjl-tools/x86-psABI/tree/hjl/master) branch 
 * The x86-64 psABI draft updated with program property can be downloaded from [here](x86-64-psABI-draft.pdf)
 * The Intel386 psABI version 1.1 can be downloaded from [here](intel386-psABI-1.1.pdf).
 * The Intel386 psABI draft updated with program property can be downloaded from [here](intel386-psABI-draft.pdf).
+* The Intel386 psABI draft for 16-bit real mode segmented code can be downloaded from [here](intel386-psABI-16bit.pdf).
 * The IA MCU psABI version 0.7 can be downloaded from [here](iamcu-psABI-0.7.pdf).

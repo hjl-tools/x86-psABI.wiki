@@ -1,10 +1,4 @@
-The [hjl/master](https://github.com/hjl-tools/x86-psABI/tree/hjl/master) branch contains x86-64 ([forum](https://groups.google.com/forum/#!forum/x86-64-abi)) specification. The [hjl/x86/master](https://github.com/hjl-tools/x86-psABI/tree/hjl/x86/master) branch contains IA-32 ([forum](https://groups.google.com/forum/#!forum/ia32-abi)) specification. The [hjl/mcu/master](https://github.com/hjl-tools/x86-psABI/tree/hjl/mcu/master) branch contains IA MCU ([forum](https://groups.google.com/forum/#!forum/ia32-abi)) specification.
-
-* The x86-64 psABI version 1.0 can be downloaded from [here](x86-64-psABI-1.0.pdf)
-* The x86-64 psABI draft updated with program property can be downloaded from [here](x86-64-psABI-draft.pdf)
-* The Intel386 psABI version 1.1 can be downloaded from [here](intel386-psABI-1.1.pdf).
-* The Intel386 psABI draft updated with program property can be downloaded from [here](intel386-psABI-draft.pdf).
-* The Intel386 psABI draft for 16-bit real mode segmented code can be downloaded from [here](intel386-psABI-16bit.pdf).
-* The IA MCU psABI version 0.7 can be downloaded from [here](iamcu-psABI-0.7.pdf).
-
-All x86-64 psABI changes should be sent to https://gitlab.com/x86-psABIs/x86-64-ABI.
+* x86-64 psABI has been moved to
+  https://gitlab.com/x86-psABIs/x86-64-ABI
+* Intel386 psABI and IA MCU psABI have been moved to
+  https://gitlab.com/x86-psABIs/i386-ABI
